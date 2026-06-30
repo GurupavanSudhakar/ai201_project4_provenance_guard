@@ -1,0 +1,24 @@
+
+# Project Reference Files
+p2_docs/
+p4_docs/
+
+# Claude
+CLAUDE.md
+
+# API keys — never commit these
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+
+# Runtime logs
+server.log
+server_err.log
+
